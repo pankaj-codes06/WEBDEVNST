@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        background-color: black;
+        /*grid-template-columns: repeat(6, 50px);
+        grid-template-rows: 50px 50px;*/
+        grid-template-rows: repeat(2, 50px);
+        grid-template-columns: repeat(3, 50px);
+        row-gap: 10px;
+        column-gap: 10px;
+        grid-gap: 10px 30px;
+      }
+      .container div {
+        border: 1px solid white;
+        color: white;
+        font-size: 1em;
+        text-align: center;
+      }
+      .div1 {
+        background-color: blue;
+        grid-column: 1 /4;
+        grid-row: 1/2;
+      }
+      .div2 {
+        background-color: green;
+      }
+      .div3 {
+        background-color: red;
+      }
+      .div4 {
+        background-color: orange;
+      }
+      .div5 {
+        background-color: purple;
+      }
+      .div6 {
+        background-color: brown;
+      }
+      /* .div1,.div3,.div5{grid-column: 1/span 2;} */
+    </style>
+  </head>
+
+  <body style="margin: 0px; padding: 0px">
+    <div class="container">
+      <div class="div1">p</div>
+      <div class="div2">a</div>
+      <div class="div3">n</div>
+      <div class="div4">k</div>
+      <div class="div5">a</div>
+      <div class="div6">j</div>
+    </div>
+  </body>
+</html>
